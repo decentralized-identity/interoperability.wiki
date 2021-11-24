@@ -1,1 +1,1 @@
-Here are they
+Here are they: IETF, W3C, W3C CCG, Hyperledger Aries, Trust over IP, IEEE.

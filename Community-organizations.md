@@ -8,17 +8,17 @@ E.g. [FIDO Authentication via CTAP 2.x](https://fidoalliance.org/fido-authentica
 
 E.g. [Aries](https://www.hyperledger.org/use/aries) and [Indy](https://www.hyperledger.org/use/hyperledger-indy)
 
-## IEEE
+## [IEEE](https://www.ieee.org//)
 
-## IETF
+## [IETF](https://www.ietf.org)
 
 [JOSE](https://datatracker.ietf.org/wg/jose/about/), [OAuth](https://tools.ietf.org/wg/oauth/) and emerging work on [GNAP](https://tools.ietf.org/wg/gnap/)
 
-## IRTF
+## [IRTF](https://irtf.org)
 
 Closely related to IETF, [CFRG](https://datatracker.ietf.org/rg/cfrg/about/)
 
-## ISO
+## [ISO](https://www.iso.org/)
 
 International Standards body of member countries. Passports and [Mobile Drivers Licenses](https://www.iso.org/cms/render/live/en/sites/isoorg/contents/data/standard/06/90/69084.html)
 
@@ -28,4 +28,4 @@ International Standards body of member countries. Passports and [Mobile Drivers 
 
 ## [Trust over IP](https://trustoverip.org)
 
-## W3C
+## [W3C](https://www.w3.org)

@@ -12,16 +12,20 @@ E.g. [Aries](https://www.hyperledger.org/use/aries) and [Indy](https://www.hyper
 
 ## IETF
 
-[JOSE](https://datatracker.ietf.org/wg/jose/about/)
+[JOSE](https://datatracker.ietf.org/wg/jose/about/), [OAuth](https://tools.ietf.org/wg/oauth/) and emerging work on [GNAP](https://tools.ietf.org/wg/gnap/)
 
-##IRTF
+## IRTF
 
 Closely related to IETF, [CFRG](https://datatracker.ietf.org/rg/cfrg/about/)
 
 ## ISO
 
-## OpenID Foundation
+International Standards body of member countries. Passports and [Mobile Drivers Licenses](https://www.iso.org/cms/render/live/en/sites/isoorg/contents/data/standard/06/90/69084.html)
 
-## Trust over IP
+## [OpenID Foundation](https://openid.net/)
+
+[OpenID Connect](https://openid.net/wg/connect/) protocol as well as [eKYC and Identity Assurance](https://openid.net/wg/ekyc-ida/) and efforts for vertical collaboration such as the [Financial-grade API WG](https://openid.net/wg/fapi/)
+
+## [Trust over IP](https://trustoverip.org)
 
 ## W3C
